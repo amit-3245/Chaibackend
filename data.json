@@ -1,0 +1,11 @@
+{
+  "key": "value",
+  "number": 123,
+  "isActive": true,
+  "items": ["apple", "banana", "mango"],
+  "user": {
+    "id": 1,
+    "name": "Amit Sharma",
+    "email": "amit@example.com"
+  }
+}
